@@ -1,0 +1,9 @@
+services:
+  api:
+    image: avi1213/eliteinventory:latest
+    container_name: elite-inventory-api
+    ports:
+      - "1213:1213"
+    env_file:
+      - .env
+    restart: unless-stopped
